@@ -6,7 +6,9 @@
 
 ### Commands & Permissions
 
-* /plogs <Username> - Get logs of a player from database
+Give access to all Commands `playerlogs.command.playerlogs`
+
+* /plogs <Username> - Get logs of a player from database - `playerlogs.command.playerlogs`
 
 **Not Added Commands**
 * /plogs transfer - Transfer your data from SQLite Database to MySQL (Not Added) 
