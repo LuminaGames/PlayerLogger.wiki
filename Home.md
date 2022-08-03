@@ -6,7 +6,9 @@
 
 ### Commands & Permissions
 
-Give access to all Commands `playerlogs.command.playerlogs`
+**This wiki is based on version 1.1-ALPHA**
+
+Give access to all Commands `playerlogs.command.*`
 
 * /plogs <Username> - Get logs of a player from database - `playerlogs.command.playerlogs`
 
