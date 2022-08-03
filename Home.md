@@ -1,4 +1,3 @@
-# Player Logger Wiki Page
 
 ### Installation
 * Stop your Server
