@@ -23,7 +23,7 @@ Give access to all Commands `playerlogs.command.*`
 **Warning**: Plugin will still store his data on next login. To prevent this give them the bypass permission
 
 ### Features and Bug Fixes to be done
-
+* Add Alias to the main command
 * Add Support to Bungeecord/Proxy Servers
 * Clean Up and arrange a lot of code
 * Add Chat Logging System
