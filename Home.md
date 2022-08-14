@@ -6,14 +6,16 @@
 
 ### Commands & Permissions
 
-**This wiki is based on version 1.1-ALPHA**
+**This wiki is based on version 1.0**
 
 Give access to all Commands `playerlogs.command.*`
 
-* /plogs <Username> - Get logs of a player from database - `playerlogs.command.playerlogs`
+* /playerlogger getlogs <Username> - Get logs of a player from database - `transfer.command.getlogs`
+* /playerlogger transfer - Transfer your database logs from SQLite Database to MySQL Server Database - `playerlogger.command.transfer`
+* /playerlogger firstjoinlocation - Get the first joining coordinates of a player - `playerlogger.command.firstjoinlocation`
+* /playerlogger lastlogoutlocation - Get the location where player logged out - `playerlogger.command.lastlogoutlocation`
 
 **Not Added Commands**
-* /plogs transfer - Transfer your data from SQLite Database to MySQL (Not Added) 
 
 **Warning**: This command can only be ran once. You need to change a boolean in the config to retry the command
 * /plogs purge <Player> - Purge the logs of a player from database. 
@@ -22,10 +24,7 @@ Give access to all Commands `playerlogs.command.*`
 
 ### Features and Bug Fixes to be done
 
-* Fix MySQL Connection issue
 * Add Support to Bungeecord/Proxy Servers
-* Log the first join coordinates and world of the player
-* Log the log out coordinates and world of the player
 * Clean Up and arrange a lot of code
-* Add Chat Logginf System
+* Add Chat Logging System
 * Add Command Logging System
