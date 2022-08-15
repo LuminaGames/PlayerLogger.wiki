@@ -6,7 +6,7 @@
 
 ### Commands & Permissions
 
-**This wiki is based on version 1.0**
+**This wiki is based on version 1.0.1**
 
 Give access to all Commands `playerlogs.command.*`
 
