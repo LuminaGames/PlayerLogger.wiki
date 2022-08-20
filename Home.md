@@ -6,21 +6,15 @@
 
 ### Commands & Permissions
 
-**This wiki is based on version 1.0.1**
+**This wiki is based on version 1.1.1**
 
 Give access to all Commands `playerlogs.command.*`
 
-* /playerlogger getlogs <Username> - Get logs of a player from database - `transfer.command.getlogs`
-* /playerlogger transfer - Transfer your database logs from SQLite Database to MySQL Server Database - `playerlogger.command.transfer`
+* /playerlogger getlogs <Username> - Get logs of a player from database - `playerlogger.command.getlogs`
 * /playerlogger firstjoinlocation - Get the first joining coordinates of a player - `playerlogger.command.firstjoinlocation`
 * /playerlogger lastlogoutlocation - Get the location where player logged out - `playerlogger.command.lastlogoutlocation`
+* /playerlogger getchatlogs - Get Chat logs of a user. (Present in the plugin but still in development)
 
-**Not Added Commands**
-
-**Warning**: This command can only be ran once. You need to change a boolean in the config to retry the command
-* /plogs purge <Player> - Purge the logs of a player from database. 
-
-**Warning**: Plugin will still store his data on next login. To prevent this give them the bypass permission
 
 ### Features and Bug Fixes to be done
 * Add Alias to the main command
