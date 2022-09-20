@@ -6,14 +6,15 @@
 
 ### Commands & Permissions
 
-**This wiki is based on version 1.1.1**
+**This wiki is based on version 1.1.2**
 
 Give access to all Commands `playerlogs.command.*`
 
-* /playerlogger getlogs <Username> - Get logs of a player from database - `playerlogger.command.getlogs`
-* /playerlogger firstjoinlocation - Get the first joining coordinates of a player - `playerlogger.command.firstjoinlocation`
-* /playerlogger lastlogoutlocation - Get the location where player logged out - `playerlogger.command.lastlogoutlocation`
-* /playerlogger getchatlogs - Get Chat logs of a user. (Present in the plugin but still in development)
+* /plogger getlogs <Username> - Get logs of a player from database - `playerlogger.command.getlogs`
+* /plogger firstjoinlocation - Get the first joining coordinates of a player - `playerlogger.command.firstjoinlocation`
+* /plogger lastlogoutlocation - Get the location where player logged out - `playerlogger.command.lastlogoutlocation`
+* /plogger getchatlogs - Get Chat logs of a user. (Present in the plugin but still in development)
+* /plogger reload - Reload the plugin configuration.
 
 
 ### Features and Bug Fixes to be done
