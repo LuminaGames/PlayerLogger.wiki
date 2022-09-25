@@ -14,7 +14,7 @@ Give access to all Commands `playerlogs.command.*`
 * /plogger firstjoinlocation - Get the first joining coordinates of a player - `playerlogger.command.firstjoinlocation`
 * /plogger lastlogoutlocation - Get the location where player logged out - `playerlogger.command.lastlogoutlocation`
 * /plogger getchatlogs - Get Chat logs of a user. (Present in the plugin but still in development)
-* /plogger reload - Reload the plugin configuration.
+* /plogger reload - Reload the plugin configuration. `playerlogger.command.reload`
 
 
 ### Features and Bug Fixes to be done
