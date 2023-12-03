@@ -10,12 +10,12 @@
 
 Give access to all Commands `playerlogs.command.*`
 
-* /plogger getlogs <Username> - Get logs of a player from database - `playerlogger.command.getlogs`
-* /plogger firstjoinlocation <username> - Get the first joining coordinates of a player - `playerlogger.command.firstjoinlocation`
-* /plogger lastlogoutlocation <username> - Get the location where player logged out - `playerlogger.command.lastlogoutlocation`
-* /plogger getchatlogs <username> [newest | oldest] <limit> - Get Chat logs of a user. `playerlogger.command.getchatlogs`
-* /plogger getcommandlogs <username> [newest | oldest] <limit> - Get Chat logs of a user. `playerlogger.command.getcommandlogs`
-* /plogger reload - Reload the plugin configuration. `playerlogger.command.reload`
+* `/plogger getlogs <Username>` - Get logs of a player from database - `playerlogger.command.getlogs`
+* `/plogger firstjoinlocation <username>` - Get the first joining coordinates of a player - `playerlogger.command.firstjoinlocation`
+* `/plogger lastlogoutlocation <username>` - Get the location where player logged out - `playerlogger.command.lastlogoutlocation`
+* `/plogger getchatlogs <username> [newest | oldest] <limit>` - Get Chat logs of a user. `playerlogger.command.getchatlogs`
+* `/plogger getcommandlogs <username> [newest | oldest] <limit>` - Get Chat logs of a user. `playerlogger.command.getcommandlogs`
+* `/plogger reload` - Reload the plugin configuration. `playerlogger.command.reload`
 
 
 ### Features and Bug Fixes to be done
