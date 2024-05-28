@@ -1,4 +1,7 @@
 
+# Documentation Moved Here: [LINK](https://docs.vedant.lol/player-logger)
+
+
 ### Installation
 * Stop your Server
 * Put the jar in the /plugins/ directory
